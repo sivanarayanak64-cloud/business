@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Results</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#dcdcdc;
+}
+
+.sidenav{
+height:100%;
+width:200px;
+position:fixed;
+background:#ff4b3a;
+padding-top:30px;
+}
+
+.sidenav a{
+display:block;
+color:white;
+padding:15px;
+text-decoration:none;
+}
+
+.sidenav a:hover{
+background:white;
+color:black;
+}
+
+.main{
+margin-left:220px;
+padding:40px;
+}
+
+.box{
+background:#e6d9c3;
+padding:30px;
+width:420px;
+border-radius:10px;
+box-shadow:0 10px 20px gray;
+}
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:1px solid gray;
+}
+
+button{
+background:#ff5722;
+color:white;
+border:none;
+padding:12px;
+width:100%;
+font-size:16px;
+cursor:pointer;
+}
+
+.captcha{
+background:#333;
+color:white;
+font-size:20px;
+letter-spacing:5px;
+text-align:center;
+padding:10px;
+margin-top:10px;
+}
+
+.result{
+font-size:24px;
+margin-top:20px;
+font-weight:bold;
+}
+
+</style>
+
+<script>
+
+var captchaCode="";
+
+function generateCaptcha(){
+
+captchaCode=Math.floor(1000+Math.random()*9000);
+
+document.getElementById("captchaText").innerHTML=captchaCode;
+
+}
+
+function checkResult(){
+
+var userCaptcha=document.getElementById("captchaInput").value;
+
+var result=document.getElementById("result");
+
+if(userCaptcha!=captchaCode){
+
+alert("Captcha Incorrect");
+
+generateCaptcha();
+
+return;
+
+}
+
+var hall=document.getElementById("hall").value;
+
+if(hall % 2 == 0){
+
+result.innerHTML="PASS";
+result.style.color="green";
+
+}
+else{
+
+result.innerHTML="FAIL";
+result.style.color="red";
+
+}
+
+}
+
+</script>
+
+</head>
+
+<body onload="generateCaptcha()">
+
+<div class="sidenav">
+<a href="home.html">Home</a>
+<a href="service.html">Service</a>
+<a href="complaint.html">Complaint</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">About</a>
+<a href="result.html">Results</a>
+</div>
+
+<div class="main">
+
+<h1>Student Results</h1>
+
+<div class="box">
+
+<input type="text" id="hall" placeholder="Enter Hall Ticket Number">
+
+<div id="captchaText" class="captcha"></div>
+
+<input type="text" id="captchaInput" placeholder="Enter Captcha">
+
+<button onclick="checkResult()">Submit</button>
+
+<div id="result" class="result"></div>
+
+</div>
+
+</div>
+
+</body>
+</html>

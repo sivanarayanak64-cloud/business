@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Student Information Portal</title>
+
+<style>
+
+body
+{
+font-family: Arial;
+background: linear-gradient(120deg,#667eea,#764ba2);
+text-align:center;
+margin:0;
+padding:0;
+}
+
+h1
+{
+color:white;
+margin-top:40px;
+}
+
+.container
+{
+display:flex;
+justify-content:center;
+margin-top:60px;
+gap:40px;
+}
+
+.box
+{
+background:white;
+width:250px;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.box h2
+{
+margin-bottom:20px;
+}
+
+input
+{
+width:90%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button
+{
+width:100%;
+padding:10px;
+background:#4CAF50;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover
+{
+background:#2e7d32;
+}
+
+.register
+{
+margin-top:10px;
+}
+
+.register a
+{
+text-decoration:none;
+color:blue;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Student Information System</h1>
+
+<div class="container">
+
+<div class="box">
+
+<h2>Student Login</h2>
+
+<input type="text" placeholder="Student ID">
+
+<input type="password" placeholder="Password">
+
+<button onclick="location.href='home.html'">Login</button>
+
+<div class="register">
+<p>New Student?</p>
+<a href="register.html">Register Here</a>
+</div>
+
+</div>
+
+
+<div class="box">
+
+<h2>Teacher Login</h2>
+
+<input type="text" placeholder="Teacher ID">
+
+<input type="password" placeholder="Password">
+
+<button onclick="location.href='home.html'">Login</button>
+
+</div>
+
+
+<div class="box">
+
+<h2>Work Members</h2>
+
+<input type="text" placeholder="Member ID">
+
+<input type="password" placeholder="Password">
+
+<button onclick="location.href='home.html'">Login</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+
+<style>
+
+body
+{
+margin:0;
+font-family:Arial;
+background:#f4f6f9;
+}
+
+/* Side Navigation */
+
+.sidenav
+{
+height:100%;
+width:200px;
+position:fixed;
+background:linear-gradient(#ff512f,#dd2476);
+padding-top:30px;
+}
+
+.sidenav a
+{
+display:block;
+color:white;
+padding:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+.sidenav a:hover
+{
+background:white;
+color:black;
+}
+
+/* Main Content */
+
+.main
+{
+margin-left:220px;
+padding:30px;
+}
+
+/* Form Box */
+
+.formbox
+{
+background:white;
+padding:30px;
+width:500px;
+border-radius:10px;
+box-shadow:0 5px 20px gray;
+}
+
+input,select,textarea
+{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button
+{
+background:#4CAF50;
+color:white;
+padding:10px;
+border:none;
+width:100%;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover
+{
+background:#2e7d32;
+}
+
+/* Success Message */
+
+.success
+{
+display:none;
+background:#e8f5e9;
+padding:40px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 20px gray;
+}
+
+.success h2
+{
+color:green;
+}
+
+</style>
+
+<script>
+
+function submitForm()
+{
+document.getElementById("form").style.display="none";
+document.getElementById("success").style.display="block";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="sidenav">
+
+<a href="home.html">Home</a>
+<a href="service.html">Service</a>
+<a href="complaint.html">Complaint</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">About</a>
+<a href="results.html">Results</a>
+
+</div>
+
+<div class="main">
+
+<h1>Admission Apply</h1>
+
+<div id="form" class="formbox">
+
+<h3>Personal Information</h3>
+
+<input type="text" placeholder="Full Name">
+
+<input type="date">
+
+<input type="text" placeholder="Phone Number">
+
+<input type="email" placeholder="Email">
+
+<h3>Past Studying Details</h3>
+
+<input type="text" placeholder="Previous School/College">
+
+<input type="text" placeholder="10th Marks">
+
+<input type="text" placeholder="12th Marks">
+
+<select>
+<option>Select Course</option>
+<option>B.Sc</option>
+<option>B.Com</option>
+<option>B.A</option>
+<option>B.Tech</option>
+</select>
+
+<h3>Questions</h3>
+
+<textarea placeholder="Why do you want to join this college?"></textarea>
+
+<textarea placeholder="Your career goal"></textarea>
+
+<button onclick="submitForm()">Submit Application</button>
+
+</div>
+
+
+<div id="success" class="success">
+
+<h2>Application Submitted Successfully</h2>
+
+<p>Your application has been received.</p>
+
+<p>Application updates will be sent to your email soon.</p>
+
+<p>Please check your application status within <b>3-5 days</b>.</p>
+
+<p>Application Status: <b>Pending Review</b></p>
+
+</div>
+
+</div>
+
+</body>
+</html>
